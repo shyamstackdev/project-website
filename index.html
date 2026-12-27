@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary Meta Tags -->
+  <title>Ghanashyam Budhathoki — Full-Stack &amp; Mobile Application Developer</title>
+  <meta name="title" content="Ghanashyam Budhathoki — Full-Stack &amp; Mobile Application Developer">
+  <meta name="description" content="Portfolio of Ghanashyam Budhathoki, a Full-Stack &amp; Mobile Application Developer specializing in React Native, Flutter, Node.js, and modern high-impact web and mobile systems.">
+  <meta name="keywords" content="Ghanashyam Budhathoki, Full-Stack Developer, Mobile Developer, React Native, Flutter, Node.js, Next.js, Nepal Developer, Portfolio">
+  <meta name="author" content="Ghanashyam Budhathoki">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ghanashyambudhathoki.com/">
+  <meta property="og:title" content="Ghanashyam Budhathoki — Full-Stack &amp; Mobile Application Developer">
+  <meta property="og:description" content="Building software that matters. High-performance mobile applications and resilient full-stack systems.">
+  <meta property="og:image" content="https://ghanashyambudhathoki.com/og-preview.png">
+
+  <!-- Twitter Card -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://ghanashyambudhathoki.com/">
+  <meta property="twitter:title" content="Ghanashyam Budhathoki — Full-Stack &amp; Mobile Application Developer">
+  <meta property="twitter:description" content="Building software that matters. High-performance mobile applications and resilient full-stack systems.">
+  <meta property="twitter:image" content="https://ghanashyambudhathoki.com/og-preview.png">
+
+  <!-- Canonical link -->
+  <link rel="canonical" href="https://ghanashyambudhathoki.com/">
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+
+  <!-- Google Fonts: Inter (300, 400, 500, 600, 700), Playfair Display (400, 400i, 700, 700i), JetBrains Mono (400, 500) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS Play CDN (with theme token extensions) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'bg-main': '#0F0F0F',
+            'surface': '#161616',
+            'surface-elevated': '#1D1D1D',
+            'border-subtle': '#262626',
+            'border-strong': '#383838',
+            'accent-gold': '#C9A84C',
+            'accent-gold-hover': '#DFC066',
+            'text-primary': '#F5F5F0',
+            'text-secondary': '#8A8A8A',
+            'text-muted': '#555555'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom CSS for editorial magazine aesthetic, animations, and non-tailwind styles -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Structured Data: JSON-LD Person Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ghanashyam Budhathoki",
+    "alternateName": "GB",
+    "jobTitle": "Full-Stack & Mobile Application Developer",
+    "email": "mailto:ghanashyambudhathokiofficial@gmail.com",
+    "url": "https://ghanashyambudhathoki.com",
+    "sameAs": [
+      "https://github.com/[FILL - your github username]",
+      "https://linkedin.com/in/[FILL - your linkedin handle]"
+    ],
+    "knowsAbout": [
+      "Mobile Application Development",
+      "React Native",
+      "Flutter",
+      "Full-Stack Development",
+      "Node.js",
+      "React",
+      "Next.js",
+      "PostgreSQL",
+      "MongoDB",
+      "System Architecture"
+    ]
+  }
+  </script>
+</head>
+<body class="bg-[#0F0F0F] text-[#F5F5F0] selection:bg-[#C9A84C]/30 selection:text-white relative">
+
+  <!-- ========================================================================
+       NAVIGATION
+       ======================================================================== -->
+  <header>
+    <nav id="main-nav" class="fixed top-0 left-0 w-full z-50 py-5 px-6 sm:px-10 lg:px-16 transition-all duration-300" aria-label="Main Navigation">
+      <div class="max-w-7xl mx-auto flex items-center justify-between">
+        
+        <!-- Brand Logo -->
+        <a href="#home" class="group flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A84C] rounded" aria-label="Ghanashyam Budhathoki - Home">
+          <img src="images/tech-cat-avatar.png" alt="" class="site-mark site-mark-nav">
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <div class="hidden md:flex items-center space-x-8 lg:space-x-10 text-sm font-medium tracking-wide">
+          <a href="#home" class="nav-link text-[#8A8A8A] hover:text-[#F5F5F0]">Home</a>
+          <a href="#projects" class="nav-link text-[#8A8A8A] hover:text-[#F5F5F0]">Projects</a>
+          <a href="#about" class="nav-link text-[#8A8A8A] hover:text-[#F5F5F0]">About</a>
+          <a href="#contact" class="nav-link text-[#8A8A8A] hover:text-[#F5F5F0]">Contact</a>
+        </div>
+
+        <!-- Desktop CTA -->
+        <div class="hidden md:flex items-center space-x-4">
+          <a href="#contact" class="btn-talk flex items-center gap-1.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A84C]">
+            <span>Let's Talk</span>
+            <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-menu-btn" 
+                class="md:hidden p-2 text-[#F5F5F0] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A84C] rounded" 
+                aria-label="Toggle navigation menu" 
+                aria-expanded="false" 
+                aria-controls="mobile-menu">
+          <div class="w-6 h-5 flex flex-col justify-between">
+            <span class="hamburger-line line-1 w-full h-0.5 bg-[#F5F5F0] block"></span>
+            <span class="hamburger-line line-2 w-full h-0.5 bg-[#F5F5F0] block"></span>
+            <span class="hamburger-line line-3 w-full h-0.5 bg-[#F5F5F0] block"></span>
+          </div>
+        </button>
+
+      </div>
+    </nav>
+
+    <!-- Mobile Full-Screen Overlay Menu -->
+    <div id="mobile-menu" 
+         class="menu-closed fixed inset-0 z-40 bg-[#0F0F0F] flex flex-col justify-between p-8 pt-28 md:hidden border-b border-[#262626]" 
+         role="dialog" 
+         aria-modal="true" 
+         aria-label="Mobile Navigation">
+      <div class="flex flex-col space-y-7">
+        <span class="section-label mb-2">Navigation</span>
+        <a href="#home" class="mobile-nav-link font-serif text-3xl sm:text-4xl text-[#F5F5F0] hover:text-[#C9A84C] transition-colors">01 / Home</a>
+        <a href="#projects" class="mobile-nav-link font-serif text-3xl sm:text-4xl text-[#F5F5F0] hover:text-[#C9A84C] transition-colors">02 / Projects</a>
+        <a href="#about" class="mobile-nav-link font-serif text-3xl sm:text-4xl text-[#F5F5F0] hover:text-[#C9A84C] transition-colors">03 / About</a>
+        <a href="#contact" class="mobile-nav-link font-serif text-3xl sm:text-4xl text-[#F5F5F0] hover:text-[#C9A84C] transition-colors">04 / Contact</a>
+      </div>
+
+      <div class="pt-8 border-t border-[#262626] flex flex-col space-y-4">
+        <div class="flex items-center gap-2">
+          <span class="pulse-available"></span>
+          <span class="font-mono text-xs text-[#8A8A8A]">Available for new opportunities</span>
+        </div>
+        <a href="#contact" class="mobile-nav-link btn-primary w-full text-center py-3">Let's Talk</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================================================================
+         HERO SECTION (#home)
+         ======================================================================== -->
+    <section id="home" class="relative min-h-screen flex items-center px-6 sm:px-10 lg:px-16 pt-28 pb-16 overflow-hidden editorial-grid-pattern" aria-label="Hero Introduction">
+      
+      <!-- Subtle top decorative hair-line -->
+      <div class="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-[#262626] to-transparent"></div>
+
+      <div class="max-w-7xl mx-auto w-full relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          
+          <!-- Left Column: Primary Copy & Actions -->
+          <div class="lg:col-span-8 flex flex-col justify-center">
+            
+            <!-- Availability Indicator -->
+            <div class="reveal reveal-delay-1 inline-flex items-center gap-3 mb-8 w-fit px-3.5 py-1.5 rounded-full bg-[#161616] border border-[#262626]">
+              <span class="pulse-available" aria-hidden="true"></span>
+              <span class="font-mono text-xs tracking-wider text-[#8A8A8A] uppercase">Available for new projects</span>
+            </div>
+
+            <p id="visitor-welcome" class="visitor-welcome" aria-live="polite" hidden></p>
+
+            <!-- Headline -->
+            <h1 class="reveal reveal-delay-2 font-serif hero-display-title text-[#F5F5F0] font-bold mb-6">
+              Building software that <span class="headline-matters italic font-normal text-[#C9A84C]">matters</span>.
+            </h1>
+
+            <!-- Sub-headline -->
+            <h2 class="reveal reveal-delay-3 font-mono text-sm sm:text-base md:text-lg text-[#C9A84C] tracking-wide mb-6 uppercase">
+              Full-Stack &amp; Mobile Application Developer
+            </h2>
+
+            <!-- Narrative Paragraph -->
+            <p class="reveal reveal-delay-4 text-base sm:text-lg text-[#8A8A8A] max-w-2xl leading-relaxed mb-10 font-normal">
+              I architect and craft resilient, high-performance digital products — from robust backend ecosystems to fluid, tactile mobile applications with obsessive attention to craft, typography, and human experience.
+            </p>
+
+            <!-- Call to Actions -->
+            <div class="reveal reveal-delay-5 flex flex-wrap items-center gap-4 sm:gap-6">
+              <a href="#projects" class="btn-primary">
+                <span>Explore Projects</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+              </a>
+              <a href="#contact" class="btn-outline">
+                <span>Get in Touch</span>
+              </a>
+            </div>
+
+            <!-- Footnote coordinates / editorial detail -->
+            <div class="reveal reveal-delay-5 mt-14 pt-8 border-t border-[#262626] flex flex-wrap items-center gap-6 sm:gap-10 text-xs font-mono text-[#555555]">
+              <div><span class="text-[#8A8A8A]">LOCATION:</span> Kathmandu, Nepal (Remote)</div>
+              <div><span class="text-[#8A8A8A]">FOCUS:</span> Mobile • Web • Architecture</div>
+              <div><span class="text-[#8A8A8A]">EDITION:</span> 2024 / 2025</div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Bottom subtle gradient border -->
+      <div class="absolute bottom-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-[#262626] to-transparent"></div>
+    </section>
+
+    <!-- ========================================================================
+         PROJECTS SECTION (#projects)
+         ======================================================================== -->
+    <section id="projects" class="py-24 md:py-32 px-6 sm:px-10 lg:px-16 border-b border-[#262626] relative bg-[#0F0F0F]" aria-label="Selected Projects">
+      <div class="max-w-7xl mx-auto">
+        
+        <!-- Header & Editorial Metadata -->
+        <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-6 pb-12 border-b border-[#262626]">
+          <div>
+            <div class="flex items-center gap-3 mb-3">
+              <span class="section-label">SELECTED WORK</span>
+              <span class="text-[#555555] font-mono text-xs">—</span>
+              <span class="font-mono text-xs text-[#555555]">02</span>
+            </div>
+            <h2 class="font-serif section-display-title text-[#F5F5F0] font-bold">
+              Engineering with <span class="italic font-normal text-[#C9A84C]">purpose</span>.
+            </h2>
+          </div>
+          <div class="text-left md:text-right font-mono text-xs text-[#8A8A8A]">
+            <span>SHOWING: </span>
+            <span id="project-count" class="text-[#C9A84C] font-semibold">5 of 5</span>
+            <span class="text-[#555555]"> PRODUCTIONS</span>
+          </div>
+        </div>
+
+        <!-- Filter & Search Controls Bar -->
+        <div class="reveal reveal-delay-1 py-6 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 border-b border-[#262626]">
+          
+          <!-- Category Filters -->
+          <div class="flex flex-wrap items-center gap-1.5 sm:gap-2" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="All" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="Mobile" role="tab" aria-selected="false">Mobile</button>
+            <button type="button" class="filter-btn" data-filter="Web" role="tab" aria-selected="false">Web</button>
+            <button type="button" class="filter-btn" data-filter="Full-Stack" role="tab" aria-selected="false">Full-Stack</button>
+          </div>
+
+          <!-- Search Input Field -->
+          <div class="relative w-full lg:w-72">
+            <label for="project-search" class="sr-only">Search projects</label>
+            <input type="text" 
+                   id="project-search" 
+                   class="search-field w-full py-2 pl-9 pr-4 rounded placeholder-[#555555] text-xs" 
+                   placeholder="Search project or tech...">
+            <svg class="w-4 h-4 text-[#555555] absolute left-2.5 top-2.5 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+            </svg>
+          </div>
+
+        </div>
+
+        <!-- Editorial Projects List (Dynamically Rendered via js/main.js) -->
+        <div id="projects-list" class="reveal reveal-delay-2" aria-live="polite">
+          <!-- Populated by JavaScript -->
+        </div>
+
+        <!-- No Results Fallback State -->
+        <div id="projects-no-results" class="hidden py-20 text-center border-b border-[#262626]">
+          <p class="font-serif text-2xl text-[#8A8A8A] mb-2 italic">No projects found matching your query.</p>
+          <p class="font-mono text-xs text-[#555555]">Try clearing your search term or selecting another category.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         ABOUT SECTION (#about)
+         ======================================================================== -->
+    <section id="about" class="py-24 md:py-32 px-6 sm:px-10 lg:px-16 border-b border-[#262626] bg-[#0F0F0F] relative" aria-label="About Ghanashyam Budhathoki">
+      <div class="max-w-7xl mx-auto">
+        
+        <!-- Header & Section Label -->
+        <div class="reveal flex items-center gap-3 mb-12 sm:mb-16">
+          <span class="section-label">ABOUT</span>
+          <span class="text-[#555555] font-mono text-xs">—</span>
+          <span class="font-mono text-xs text-[#555555]">03</span>
+        </div>
+
+        <!-- Asymmetric Two-Column Editorial Layout -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          
+          <!-- Left Column: Profile Photo + Pull-Quote & Philosophy -->
+          <div class="reveal lg:col-span-5 flex flex-col gap-10">
+
+            <!-- Profile Photo -->
+            <div class="relative w-fit">
+              <div class="w-48 h-60 sm:w-56 sm:h-72 overflow-hidden border border-[#262626]" style="clip-path: polygon(0 0, 100% 0, 100% 92%, 88% 100%, 0 100%)">
+                <img src="images/profile.jpg"
+                     alt="Ghanashyam Budhathoki — Full-Stack & Mobile Developer"
+                     class="w-full h-full object-cover object-top grayscale hover:grayscale-0 transition-all duration-700"
+                     loading="lazy">
+              </div>
+              <!-- Decorative gold accent line -->
+              <div class="absolute -bottom-3 left-0 w-16 h-[2px] bg-[#C9A84C]"></div>
+            </div>
+
+            <blockquote class="border-l-2 border-[#C9A84C] pl-6 sm:pl-8 py-2">
+              <p class="font-serif text-2xl sm:text-3xl lg:text-4xl italic text-[#F5F5F0] leading-snug mb-6">
+                &ldquo;Software isn't merely code that executes; it is the thoughtful bridge between human ambition and everyday reality.&rdquo;
+              </p>
+              <footer class="font-mono text-xs tracking-wider uppercase text-[#C9A84C]">
+                — Ghanashyam &amp;Budhathoki 
+              </footer>
+            </blockquote>
+
+            <!-- Experience Minimal Timeline -->
+            <div class="mt-12 sm:mt-16 pt-8 border-t border-[#262626]">
+              <span class="section-label block mb-6">TRAJECTORY</span>
+              <div class="space-y-6 font-mono text-xs">
+                
+                <div class="flex items-start justify-between gap-4">
+                  <div>
+                    <h4 class="font-semibold text-[#F5F5F0] text-sm font-sans">Full-Stack &amp; Mobile Engineer</h4>
+                    <p class="text-[#8A8A8A]">Independent Consultant &amp; Product Developer</p>
+                  </div>
+                  <span class="text-[#555555] whitespace-nowrap">2023 — Present</span>
+                </div>
+
+                <div class="flex items-start justify-between gap-4">
+                  <div>
+                    <h4 class="font-semibold text-[#F5F5F0] text-sm font-sans">Mobile Application Specialist</h4>
+                    <p class="text-[#8A8A8A]">NepalPay Ecosystem &amp; Client Projects</p>
+                  </div>
+                  <span class="text-[#555555] whitespace-nowrap">2023 — 2024</span>
+                </div>
+
+                <div class="flex items-start justify-between gap-4">
+                  <div>
+                    <h4 class="font-semibold text-[#F5F5F0] text-sm font-sans">Frontend &amp; Software Developer</h4>
+                    <p class="text-[#8A8A8A]">Web Architectures &amp; Open Source</p>
+                  </div>
+                  <span class="text-[#555555] whitespace-nowrap">2021 — 2023</span>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Narrative Bio & Flowing Tag Cloud Skills -->
+          <div class="reveal reveal-delay-2 lg:col-span-7 flex flex-col space-y-10">
+            
+            <!-- Bio Paragraphs -->
+            <div class="space-y-5 text-base sm:text-lg text-[#8A8A8A] leading-relaxed">
+              <p>
+                Hello, I am <a href="https://www.ghanashyambudhathoki.com.np/" target="_blank" rel="noopener noreferrer" class="text-[#F5F5F0] font-medium no-underline hover:text-[#C9A84C] transition-colors">Ghanashyam Budhathoki</a>, a developer dedicated to engineering systems that are as technically sound as they are intuitive to use. With a foundation spanning both native/cross-platform mobile applications and scalable full-stack web platforms, I translate complex challenges into clean, performant architectures.
+              </p>
+              <p>
+                Whether building payment ecosystems handling high transaction velocities, real-time collaboration engines, or refined consumer mobile experiences, I focus relentlessly on code longevity, fluid interaction design, and uncompromising performance.
+              </p>
+              <p>
+                I thrive at the intersection of rigorous engineering discipline and modern design aesthetics — crafting software that feels natural, fast, and indispensable.
+              </p>
+              <p>
+                Beyond programming and coding, I enjoy writing poems and stories, watching NPL cricket, and cheering for <a href="https://sudurpaschimroyals.com/" target="_blank" rel="noopener noreferrer" class="text-[#F5F5F0] font-medium no-underline hover:text-[#C9A84C] transition-colors">Sudurpaschim Royals</a>.
+              </p>
+            </div>
+
+            <!-- Skills Tag Cloud (Categorized, NOT Progress Bars) -->
+            <div class="pt-8 border-t border-[#262626]">
+              <span class="section-label block mb-6">TECHNICAL PROFICIENCIES &amp; SKILLS</span>
+
+              <div class="space-y-6">
+                <!-- Group 1: Mobile & Frontend -->
+                <div>
+                  <h4 class="font-mono text-xs text-[#8A8A8A] uppercase tracking-wider mb-2.5">Mobile &amp; Frontend</h4>
+                  <div class="flex flex-wrap gap-2">
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/flutter.svg" alt="" loading="lazy">Flutter</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/dart.svg" alt="" loading="lazy">Dart</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/expo.svg" alt="" loading="lazy">Expo</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/react.svg" alt="" loading="lazy">React.js</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/nextdotjs.svg" alt="" loading="lazy">Next.js</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/typescript.svg" alt="" loading="lazy">TypeScript</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/vuedotjs.svg" alt="" loading="lazy">Vue.js</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/tailwindcss.svg" alt="" loading="lazy">Tailwind CSS</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/redux.svg" alt="" loading="lazy">Redux</span>
+                    <span class="tech-tag">Zustand</span>
+                  </div>
+                </div>
+
+                <!-- Group 2: Backend & Systems -->
+                <div>
+                  <h4 class="font-mono text-xs text-[#8A8A8A] uppercase tracking-wider mb-2.5">Backend &amp; Distributed Systems</h4>
+                  <div class="flex flex-wrap gap-2">
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/python.svg" alt="" loading="lazy">Python</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/nodedotjs.svg" alt="" loading="lazy">Node.js</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/express.svg" alt="" loading="lazy">Express.js</span>
+                    <span class="tech-tag">RESTful APIs</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/graphql.svg" alt="" loading="lazy">GraphQL</span>
+                    <span class="tech-tag">WebSockets</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/socketdotio.svg" alt="" loading="lazy">Socket.IO</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/jsonwebtokens.svg" alt="" loading="lazy">JWT</span>
+                    <span class="tech-tag">NextAuth</span>
+                    <span class="tech-tag">Payment Gateway Integrations</span>
+                  </div>
+                </div>
+
+                <!-- Group 3: Data & Cloud -->
+                <div>
+                  <h4 class="font-mono text-xs text-[#8A8A8A] uppercase tracking-wider mb-2.5">Databases, Cloud &amp; Tooling</h4>
+                  <div class="flex flex-wrap gap-2">
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/postgresql.svg" alt="" loading="lazy">PostgreSQL</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/mongodb.svg" alt="" loading="lazy">MongoDB</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/redis.svg" alt="" loading="lazy">Redis</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/prisma.svg" alt="" loading="lazy">Prisma ORM</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/firebase.svg" alt="" loading="lazy">Firebase / Firestore</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/docker.svg" alt="" loading="lazy">Docker</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/git.svg" alt="" loading="lazy">Git</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/githubactions.svg" alt="" loading="lazy">GitHub Actions</span>
+                    <span class="tech-tag tech-tag-with-logo"><img class="tech-logo" src="images/tech-logos/linux.svg" alt="" loading="lazy">Linux</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         CONTACT SECTION (#contact)
+         ======================================================================== -->
+    <section id="contact" class="py-24 md:py-32 px-6 sm:px-10 lg:px-16 border-b border-[#262626] bg-[#0F0F0F] relative" aria-label="Contact Ghanashyam Budhathoki">
+      <div class="max-w-7xl mx-auto">
+        
+        <!-- Header & Section Label -->
+        <div class="reveal flex items-center gap-3 mb-6">
+          <span class="section-label">CONTACT</span>
+          <span class="text-[#555555] font-mono text-xs">—</span>
+          <span class="font-mono text-xs text-[#555555]">04</span>
+        </div>
+
+        <h2 class="reveal reveal-delay-1 font-serif section-display-title text-[#F5F5F0] font-bold mb-14">
+          Let's build something <span class="italic font-normal text-[#C9A84C]">together</span>.
+        </h2>
+
+        <!-- Split Layout: Contact Info Left, Form Right -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          
+          <!-- Left Column: Contact Direct Info & Social -->
+          <div class="reveal reveal-delay-2 lg:col-span-5 flex flex-col justify-between space-y-8">
+            <div>
+              <p class="text-base sm:text-lg text-[#8A8A8A] leading-relaxed mb-8">
+                Whether you have an upcoming mobile project, need full-stack system architecture, or wish to explore a collaboration, my inbox is always open.
+              </p>
+
+              <!-- Direct Email -->
+              <div class="mb-8">
+                <span class="font-mono text-xs text-[#555555] block mb-1 uppercase tracking-wider">Direct Email</span>
+                <a href="mailto:ghanashyambudhathokiofficial@gmail.com" class="text-base sm:text-lg font-mono text-[#F5F5F0] hover:text-[#C9A84C] transition-colors break-all">
+                  ghanashyambudhathokiofficial@gmail.com
+                </a>
+              </div>
+
+              <!-- Location & Status -->
+              <div class="mb-8 font-mono text-xs text-[#8A8A8A] space-y-2">
+                <div><span class="text-[#555555]">BASED IN:</span> Kathmandu, Nepal (Available for global remote)</div>
+                <div><span class="text-[#555555]">TIMEZONE:</span> UTC +5:45 (NPT) · <span class="nepal-time" aria-label="Current time in Nepal"></span></div>
+                <div><span class="text-[#555555]">RESPONSE TIME:</span> Within 24 hours</div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Social Links & Connect -->
+          <div class="reveal reveal-delay-3 lg:col-span-7">
+
+            <!-- Connect Intro -->
+            <p class="text-base sm:text-lg text-[#8A8A8A] leading-relaxed mb-10">
+              Whether you have an upcoming mobile project, need full-stack system architecture, or wish to explore a collaboration, reach out through any of these channels.
+            </p>
+
+            <!-- Direct Email -->
+            <div class="mb-10 pb-10 border-b border-[#262626]">
+              <span class="font-mono text-xs text-[#555555] block mb-3 uppercase tracking-wider">Direct Email</span>
+              <a href="mailto:ghanashyambudhathokiofficial@gmail.com"
+                 class="group inline-flex items-center gap-3 text-base sm:text-lg font-mono text-[#F5F5F0] hover:text-[#C9A84C] transition-colors duration-300 break-all">
+                ghanashyambudhathokiofficial@gmail.com
+                <svg class="arrow-icon w-4 h-4 flex-shrink-0 opacity-0 group-hover:opacity-100 transition-opacity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+
+            <!-- Location Info -->
+            <div class="mb-10 pb-10 border-b border-[#262626] font-mono text-xs text-[#8A8A8A] space-y-2">
+              <div><span class="text-[#555555]">BASED IN:</span> Kathmandu, Nepal &nbsp;·&nbsp; Available for global remote</div>
+              <div><span class="text-[#555555]">TIMEZONE:</span> UTC +5:45 (NPT) · <span class="nepal-time" aria-label="Current time in Nepal"></span></div>
+              <div><span class="text-[#555555]">RESPONSE:</span> Within 24 hours</div>
+            </div>
+
+            <!-- Social Media Links Grid -->
+            <div>
+              <span class="section-label block mb-6">CONNECT &amp; FOLLOW</span>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+                <!-- Email Card -->
+                <a href="mailto:ghanashyambudhathokiofficial@gmail.com"
+                   class="group flex items-center justify-between p-4 border border-[#262626] hover:border-[#C9A84C]/50 bg-[#161616] hover:bg-[#C9A84C]/5 transition-all duration-300">
+                  <div class="flex items-center gap-3">
+                    <svg class="w-5 h-5 text-[#8A8A8A] group-hover:text-[#C9A84C] transition-colors" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    <div>
+                      <div class="font-mono text-xs text-[#555555] uppercase tracking-wider mb-0.5">Gmail</div>
+                      <div class="text-sm text-[#F5F5F0] group-hover:text-[#C9A84C] transition-colors">Send a message</div>
+                    </div>
+                  </div>
+                  <svg class="arrow-icon w-4 h-4 text-[#555555] group-hover:text-[#C9A84C] transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/ghanashyam.budhathoki_/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="group flex items-center justify-between p-4 border border-[#262626] hover:border-[#C9A84C]/50 bg-[#161616] hover:bg-[#C9A84C]/5 transition-all duration-300">
+                  <div class="flex items-center gap-3">
+                    <svg class="w-5 h-5 text-[#8A8A8A] group-hover:text-[#C9A84C] transition-colors" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/></svg>
+                    <div>
+                      <div class="font-mono text-xs text-[#555555] uppercase tracking-wider mb-0.5">Instagram</div>
+                      <div class="text-sm text-[#F5F5F0] group-hover:text-[#C9A84C] transition-colors">@ghanashyam.budhathoki_</div>
+                    </div>
+                  </div>
+                  <svg class="arrow-icon w-4 h-4 text-[#555555] group-hover:text-[#C9A84C] transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/share/1EgcigRcu4/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="group flex items-center justify-between p-4 border border-[#262626] hover:border-[#C9A84C]/50 bg-[#161616] hover:bg-[#C9A84C]/5 transition-all duration-300">
+                  <div class="flex items-center gap-3">
+                    <svg class="w-5 h-5 text-[#8A8A8A] group-hover:text-[#C9A84C] transition-colors" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.023 4.388 11.02 10.125 11.927v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.313 0 2.686.236 2.686.236v2.976h-1.513c-1.49 0-1.956.93-1.956 1.885v2.263h3.328l-.532 3.49h-2.796V24C19.612 23.093 24 18.096 24 12.073z"/></svg>
+                    <div>
+                      <div class="font-mono text-xs text-[#555555] uppercase tracking-wider mb-0.5">Facebook</div>
+                      <div class="text-sm text-[#F5F5F0] group-hover:text-[#C9A84C] transition-colors">Visit my profile</div>
+                    </div>
+                  </div>
+                  <svg class="arrow-icon w-4 h-4 text-[#555555] group-hover:text-[#C9A84C] transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+
+                <!-- Personal Website -->
+                <a href="https://www.ghanashyambudhathoki.com.np/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="group flex items-center justify-between p-4 border border-[#262626] hover:border-[#C9A84C]/50 bg-[#161616] hover:bg-[#C9A84C]/5 transition-all duration-300">
+                  <div class="flex items-center gap-3">
+                    <svg class="w-5 h-5 text-[#8A8A8A] group-hover:text-[#C9A84C] transition-colors" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path stroke-linecap="round" stroke-linejoin="round" d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+                    <div>
+                      <div class="font-mono text-xs text-[#555555] uppercase tracking-wider mb-0.5">Primary Website</div>
+                      <div class="text-sm text-[#F5F5F0] group-hover:text-[#C9A84C] transition-colors">ghanashyambudhathoki.com.np</div>
+                    </div>
+                  </div>
+                  <svg class="arrow-icon w-4 h-4 text-[#555555] group-hover:text-[#C9A84C] transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  <div id="visitor-dialog" class="visitor-dialog" role="dialog" aria-modal="true" aria-labelledby="visitor-dialog-title" aria-describedby="visitor-dialog-message" hidden>
+    <div class="visitor-dialog-backdrop" data-visitor-dismiss></div>
+    <section class="visitor-dialog-card">
+      <button type="button" class="visitor-dialog-close" data-visitor-dismiss aria-label="Close welcome message">&times;</button>
+      <h2 id="visitor-dialog-title" class="font-serif text-3xl sm:text-4xl text-[#F5F5F0] font-bold mt-3 mb-3">Welcome</h2>
+      <p id="visitor-dialog-message" class="text-sm sm:text-base text-[#8A8A8A] leading-relaxed mb-6">What should I call you?</p>
+      <form id="visitor-name-form">
+        <label for="visitor-name" class="font-mono text-xs text-[#8A8A8A] uppercase tracking-wider block mb-2">Your name</label>
+        <input id="visitor-name" class="form-input mb-4" type="text" name="name" autocomplete="given-name" maxlength="40" placeholder="Enter your name" required>
+        <button type="submit" class="btn-primary w-full justify-center">
+          <span>Continue</span>
+        </button>
+      </form>
+      <div id="returning-visitor-actions" hidden>
+        <button type="button" class="btn-primary w-full justify-center" data-visitor-dismiss>
+          <span>Continue to website</span>
+        </button>
+      </div>
+      <p id="visitor-storage-error" class="visitor-storage-error" role="alert" hidden>Your name could not be saved in this browser. Check your browser's storage settings and try again.</p>
+    </section>
+  </div>
+
+  <div id="exit-dialog" class="visitor-dialog" role="dialog" aria-modal="true" aria-labelledby="exit-dialog-title" aria-describedby="exit-dialog-message" hidden>
+    <div class="visitor-dialog-backdrop" data-exit-dismiss></div>
+    <section class="visitor-dialog-card">
+      <button type="button" class="visitor-dialog-close" data-exit-dismiss aria-label="Close recommendation message">&times;</button>
+      <div id="exit-recommendation-content">
+        <span class="section-label">BEFORE YOU GO</span>
+        <h2 id="exit-dialog-title" class="font-serif text-3xl sm:text-4xl text-[#F5F5F0] font-bold mt-3 mb-3">
+          Good things are better <span class="italic font-normal text-[#C9A84C]">shared.</span>
+        </h2>
+        <p id="exit-dialog-message" class="text-sm sm:text-base text-[#8A8A8A] leading-relaxed mb-6">
+          If this visit gave you an idea or a little inspiration, would you share the website with a colleague, friend, or relative? Your recommendation could help someone find the right person for their next project, and it would mean a lot. Thank you for stopping by.
+        </p>
+        <p class="text-sm text-[#8A8A8A] leading-relaxed mb-5">
+          Before you go, take a look at my primary website:
+          <a href="https://www.ghanashyambudhathoki.com.np/" target="_blank" rel="noopener noreferrer" class="text-[#C9A84C] underline underline-offset-4 hover:text-[#DFC066]">
+            ghanashyambudhathoki.com.np
+          </a>
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a class="btn-primary flex-1 justify-center" href="mailto:?subject=A%20portfolio%20you%20might%20like&body=I%20thought%20you%20might%20enjoy%20this%20portfolio%3A%20https%3A%2F%2Fghanashyambudhathoki.com">
+            <span>Recommend this website</span>
+          </a>
+          <button id="maybe-next-time" type="button" class="btn-outline flex-1 justify-center">
+            <span>Maybe next time</span>
+          </button>
+        </div>
+      </div>
+      <div id="exit-goodbye-content" aria-live="polite" hidden>
+        <h2 id="exit-goodbye-title" class="font-serif text-3xl sm:text-4xl text-[#F5F5F0] font-bold mt-3 mb-3">
+          Thank you so much, <span class="italic font-normal text-[#C9A84C]">pretty stranger.</span>
+        </h2>
+        <p id="exit-goodbye-message" class="text-sm sm:text-base text-[#8A8A8A] leading-relaxed mb-6">Bye for now — I hope our paths cross again.</p>
+        <p id="exit-close-fallback" class="text-sm text-[#8A8A8A] leading-relaxed mb-5" hidden>
+          Your browser won’t let this page close itself. You can close this tab whenever you’re ready.
+        </p>
+        <button id="close-website" type="button" class="btn-primary w-full justify-center">
+          <span>Close website</span>
+        </button>
+      </div>
+    </section>
+  </div>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="py-12 px-6 sm:px-10 lg:px-16 bg-[#0F0F0F] text-xs font-mono text-[#555555]">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
+      
+      <div class="flex items-center gap-2">
+        <img src="images/tech-cat-avatar.png" alt="" class="site-mark site-mark-footer">
+        <span class="text-[#383838]">|</span>
+        <span>&copy; <span id="copyright-year"></span> Ghanashyam Budhathoki. All rights reserved.</span>
+      </div>
+
+      <div class="flex items-center gap-6">
+        <!-- Back to Top Trigger -->
+        <button id="back-to-top" 
+                class="inline-flex items-center gap-1.5 text-[#8A8A8A] hover:text-[#C9A84C] transition-colors focus:outline-none" 
+                aria-label="Back to top of page">
+          <span>Back to Top</span>
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>

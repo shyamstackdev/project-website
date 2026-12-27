@@ -1,0 +1,5 @@
+# Robots.txt for Ghanashyam Budhathoki Portfolio
+User-agent: *
+Allow: /
+
+Sitemap: https://ghanashyambudhathoki.com/sitemap.xml
